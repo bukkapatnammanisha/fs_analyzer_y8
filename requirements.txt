@@ -1,0 +1,5 @@
+Flask==3.0.2
+ultralytics==8.2.0
+opencv-python-headless
+torch
+torchvision

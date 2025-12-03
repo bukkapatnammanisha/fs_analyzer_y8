@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Forensic Object Detection</title>
+</head>
+<body style="text-align:center; font-family:Arial;">
+<h2>Object Detection using YOLOv8</h2>
+
+<form action="/detect" method="post" enctype="multipart/form-data">
+    <input type="file" name="image" required>
+    <br><br>
+    <button type="submit">Detect</button>
+</form>
+
+{% if result_image %}
+<h3>Result:</h3>
+<img src="{{ result_image }}" width="400">
+{% endif %}
+
+</body>
+</html>
